@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery Act 1 - Tabla Dinámica</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Página 1: Animaciones</a>
+        <a href="tabla.html" class="active">Página 2: Tabla</a>
+        <a href="formulario.html">Página 3: Formulario</a>
+    </nav>
+    <div class="container" id="page-2">
+        <h1>Gestión de Estudiantes</h1>
+        
+        <div class="controls">
+            <button id="btn-add-row">Agregar fila</button>
+            <button id="btn-remove-row" class="btn-secondary">Eliminar fila</button>
+        </div>
+        <table id="student-table">
+            <thead>
+                <tr>
+                    <th>Carnet</th>
+                    <th>Nombre</th>
+                    <th>Correo</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2024-0001</td>
+                    <td>Soyel Inventado</td>
+                    <td>soyel@micorreo.com.gt</td>
+                </tr>
+                <tr>
+                    <td>2024-0002</td>
+                    <td>Soyla Nueva</td>
+                    <td>soyla@micorreo.com.gt</td>
+                </tr>
+                <tr>
+                    <td>2024-0003</td>
+                    <td>Estudiante Prueba</td>
+                    <td>estudiante@micorreo.com.gt</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>

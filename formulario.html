@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery Act 1 - Formulario Estudiantil</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Página 1: Animaciones</a>
+        <a href="tabla.html">Página 2: Tabla</a>
+        <a href="formulario.html" class="active">Página 3: Formulario</a>
+    </nav>
+    <div class="container" id="page-3">
+        <h1>Evaluación de Estudiante</h1>
+        <div class="form-container">
+            <div class="form-group">
+                <label for="student-name">Nombre completo:</label>
+                <input type="text" id="student-name" placeholder="Ej: Carlos Portillo">
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem;">
+                <div class="form-group">
+                    <label for="grade-1">Nota 1:</label>
+                    <input type="number" id="grade-1" placeholder="0-100">
+                </div>
+                <div class="form-group">
+                    <label for="grade-2">Nota 2:</label>
+                    <input type="number" id="grade-2" placeholder="0-100">
+                </div>
+                <div class="form-group">
+                    <label for="grade-3">Nota 3:</label>
+                    <input type="number" id="grade-3" placeholder="0-100">
+                </div>
+            </div>
+            <div class="controls">
+                <button id="btn-length">Largo del texto</button>
+                <button id="btn-average" class="btn-secondary">Calcular Promedio</button>
+            </div>
+            <div class="result" id="result-area">
+                <h3 id="result-title">Resultado:</h3>
+                <p id="result-text"></p>
+            </div>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>

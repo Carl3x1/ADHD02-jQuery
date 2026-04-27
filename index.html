@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery Act 1 - Animaciones</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="active">Página 1: Animaciones</a>
+        <a href="tabla.html">Página 2: Tabla</a>
+        <a href="formulario.html">Página 3: Formulario</a>
+    </nav>
+    <div class="container" id="page-1">
+        <h1>Efectos de Párrafos</h1>
+        <div class="controls">
+            <button id="btn-hide">Ocultar párrafos</button>
+            <button id="btn-show">Mostrar párrafos</button>
+            <button id="btn-hide-slow">Ocultar despacio (slow)</button>
+            <button id="btn-show-fast" class="btn-secondary">Mostrar despacio (fast)</button>
+            <button id="btn-slide-up">Ocultar forma slide (2s)</button>
+            <button id="btn-slide-down" class="btn-secondary">Mostrar forma slide (2s)</button>
+        </div>
+        <div class="content-area" id="paragraph-container">
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
